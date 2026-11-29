@@ -26,7 +26,7 @@ This project is the second sectional assignment in Power BI. The goal is to load
 ---
 
 ## 🖼️ Dashboard Preview
-![Business Performance Dashboard](Dashboard Screenshot.png)
+![Business Performance Dashboard](Dashboard_Screenshot.png)
 
 The dashboard has two parts:
 - **KPI cards (top row):** Total Sales, Total No.Of Rows, No.Of Valid Records, Total Missing Values, Smallest Quantity, Largest Quantity
